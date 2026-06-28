@@ -7,7 +7,9 @@
 // DISPLAY trait 
 
 
-typedef void (*display_fn)(void*);
+typedef void (*display_fn)(const void*);
+typedef bool (*predicate_fn)(const void*);
+typedef int  (*cmp_fn)(const void*, const void*);
 
 static inline void display_char(char *x) { printf("%c", *x); }
 static inline void display_schar(signed char *x) { printf("%hhd", *x); }
