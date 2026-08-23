@@ -1,0 +1,291 @@
+[
+  {
+    "file": "src/collections/hashmap.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/collections/hashmap.c",
+      "-o",
+      "build/collections/hashmap.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/collections/hashmap.o"
+  },
+  {
+    "file": "src/collections/hashset.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/collections/hashset.c",
+      "-o",
+      "build/collections/hashset.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/collections/hashset.o"
+  },
+  {
+    "file": "src/collections/list.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/collections/list.c",
+      "-o",
+      "build/collections/list.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/collections/list.o"
+  },
+  {
+    "file": "src/collections/priority_queue.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/collections/priority_queue.c",
+      "-o",
+      "build/collections/priority_queue.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/collections/priority_queue.o"
+  },
+  {
+    "file": "src/collections/ring_buffer.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/collections/ring_buffer.c",
+      "-o",
+      "build/collections/ring_buffer.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/collections/ring_buffer.o"
+  },
+  {
+    "file": "src/collections/vector.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/collections/vector.c",
+      "-o",
+      "build/collections/vector.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/collections/vector.o"
+  },
+  {
+    "file": "src/memory/allocator.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/memory/allocator.c",
+      "-o",
+      "build/memory/allocator.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/memory/allocator.o"
+  },
+  {
+    "file": "src/memory/pool.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/memory/pool.c",
+      "-o",
+      "build/memory/pool.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/memory/pool.o"
+  },
+  {
+    "file": "src/ptr/box.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/ptr/box.c",
+      "-o",
+      "build/ptr/box.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/ptr/box.o"
+  },
+  {
+    "file": "src/ptr/shared_ptr.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/ptr/shared_ptr.c",
+      "-o",
+      "build/ptr/shared_ptr.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/ptr/shared_ptr.o"
+  },
+  {
+    "file": "src/ptr/unique_ptr.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/ptr/unique_ptr.c",
+      "-o",
+      "build/ptr/unique_ptr.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/ptr/unique_ptr.o"
+  },
+  {
+    "file": "src/async/executor.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/async/executor.c",
+      "-o",
+      "build/async/executor.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/async/executor.o"
+  },
+  {
+    "file": "src/async/runtime.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/async/runtime.c",
+      "-o",
+      "build/async/runtime.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/async/runtime.o"
+  },
+  {
+    "file": "src/async/task.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/async/task.c",
+      "-o",
+      "build/async/task.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/async/task.o"
+  },
+  {
+    "file": "src/loggers/logger.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/loggers/logger.c",
+      "-o",
+      "build/loggers/logger.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/loggers/logger.o"
+  },
+  {
+    "file": "src/utils/string.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/utils/string.c",
+      "-o",
+      "build/utils/string.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/utils/string.o"
+  },
+  {
+    "file": "src/async/platform/linux_epoll.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Wall",
+      "-Wextra",
+      "-O2",
+      "-g",
+      "-I./include",
+      "-c",
+      "src/async/platform/linux_epoll.c",
+      "-o",
+      "build/async/platform/linux_epoll.o"
+    ],
+    "directory": "/home/spidercock/Projects/cstl",
+    "output": "build/async/platform/linux_epoll.o"
+  }
+]

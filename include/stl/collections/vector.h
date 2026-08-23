@@ -7,6 +7,41 @@
 #include <stl/utils/traits.h>
 #include <stl/utils/iter.h>
 
+/*
+ * ─────────────────────────────────────────────────────────────────────
+ *  Vector(T)  —  contiguous dynamic array
+ *
+ *  A growable array of T elements stored contiguously in memory.
+ *  Supports O(1) amortised push, O(1) indexing, and a rich set of
+ *  algorithms: sort, unique, copy, filter, map, binary search, and
+ *  predicate-based queries (all_of, any_of, none_of, count_if, ...).
+ *
+ *  Use cases:
+ *    - Default dynamic sequence container
+ *    - When cache-local iteration is important
+ *    - Interfacing with C APIs that expect contiguous buffers
+ *    - Stack-like push/pop (LIFO)
+ *
+ *  Overhead:
+ *    3 × size_t metadata (capacity, length, chunk_size) per vector.
+ *    Growth factor is CSTL_VECTOR_GROWTH_FACTOR (default 2.0).
+ *    Elements are stored by value — no pointer indirection.
+ *
+ *  Safe vs unsafe:
+ *    pop_unsafe / remove_unsafe — no bounds checking (fast).
+ *    pop / remove               — panic on empty / out of bounds.
+ *    at / set / front / back    — panic on empty / out of bounds.
+ *
+ *  Example:
+ *    Vector(int) v = vector_init(int);
+ *    for (int i = 0; i < 100; i++) vector_push(int, v, i);
+ *    vector_sort(int, v, cmp_int);
+ *    long idx = vector_bin_search(int, v, 42, cmp_int);
+ *    printf("found at %ld\n", idx);
+ *    vector_destroy(v);
+ * ─────────────────────────────────────────────────────────────────────
+ */
+
 /* private */
 
 #define Vector(T) T*
@@ -57,11 +92,11 @@ void _vector_remove_safe(void** v, void* out, size_t index);
 
 /* public */
 
-#define vector_init(T) ({ T* v; _vector_init((void**)&v, sizeof(T), 10); v; })
-#define vector_with_capcacity(T, capacity) ({ T* v; _vector_init((void**)&v, sizeof(T), (capacity)); v; })
-#define vector_destroy(v) _vector_destroy(v)
-#define vector_display(T, v) _vector_display(v, DISPLAY(T))
-#define vector_debug(T, v) _vector_debug(v, DISPLAY(T))
+#define vector_init(T /* Type */) ({ T* v; _vector_init((void**)&v, sizeof(T), 10); v; })
+#define vector_with_capcacity(T /* Type */, capacity /* size_t */) ({ T* v; _vector_init((void**)&v, sizeof(T), (capacity)); v; })
+#define vector_destroy(v /* Vector(_) */) _vector_destroy(v)
+#define vector_display(T /* Type */, v /* Vector(T) */) _vector_display(v, DISPLAY(T))
+#define vector_debug(T /* Type */, v /* Vector(T) */ ) _vector_debug(v, DISPLAY(T))
 #define vector_len(v) _vector_len(v)
 #define vector_capacity(v) _vector_capacity(v)
 #define vector_chunk_size(v) _vector_chunk_size(v)

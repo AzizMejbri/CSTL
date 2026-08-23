@@ -8,7 +8,8 @@ SRCS  = $(wildcard $(SRC_DIR)/collections/*.c) \
         $(wildcard $(SRC_DIR)/memory/*.c) \
         $(wildcard $(SRC_DIR)/ptr/*.c) \
         $(wildcard $(SRC_DIR)/async/*.c) \
-        $(wildcard $(SRC_DIR)/loggers/*.c)
+        $(wildcard $(SRC_DIR)/loggers/*.c) \
+        $(wildcard $(SRC_DIR)/utils/*.c)
 
 SRCS += $(SRC_DIR)/async/platform/$(shell uname | tr A-Z a-z)_epoll.c
 
@@ -19,7 +20,7 @@ TEST_DIR = ./tests/unit
 TEST_SRCS = $(wildcard $(TEST_DIR)/*.c)
 TEST_BINS = $(patsubst $(TEST_DIR)/test_%.c,$(BUILD_DIR)/test_%,$(TEST_SRCS))
 
-BENCH_DIR = ./tests/bench
+BENCH_DIR = ./tests/benchmarks
 BENCH_SRCS = $(wildcard $(BENCH_DIR)/*.c)
 BENCH_BINS = $(patsubst $(BENCH_DIR)/bench_%.c,$(BUILD_DIR)/bench_%,$(BENCH_SRCS))
 
